@@ -1,0 +1,16 @@
+{
+  "name": "Crown of Glory Schools",
+  "short_name": "Crown of Glory",
+  "description": "Official download page for the Crown of Glory Schools Android app.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08182E",
+  "theme_color": "#08182E",
+  "icons": [
+    {
+      "src": "assets/school_crest.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
