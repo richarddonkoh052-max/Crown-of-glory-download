@@ -8,7 +8,7 @@
   "theme_color": "#08182E",
   "icons": [
     {
-      "src": "assets/school_crest.png",
+      "src": "school_crest.png",
       "sizes": "512x512",
       "type": "image/png"
     }
